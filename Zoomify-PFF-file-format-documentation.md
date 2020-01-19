@@ -101,3 +101,7 @@ In order to get the image, you can call
 #### requestType = 0
 
 Returns a tile, with the right header prepended.
+
+## Examples
+Here are some example pff files:
+  - [`ZoomifyImageExample3.pff`](https://github.com/lovasoa/pff-extract/files/4083159/ZoomifyImageExample3.pff.gz)
