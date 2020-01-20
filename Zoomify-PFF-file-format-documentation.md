@@ -68,7 +68,7 @@ The **ZoomifyServlet** can take four arguments, passed as GET parameters:
 
  - `file` : the path to the pff file
  - `vers` : pff file version number
- - `header` : the size of the JFIF headers table
+ - `head` : the size of the JFIF headers table
  - `begin` : a beginning offset in the pff file (in bytes)
  - `end` : end offset
  - `requestType`: see below
