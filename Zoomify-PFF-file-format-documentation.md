@@ -103,5 +103,12 @@ In order to get the image, you can call
 Returns a tile, with the right header prepended.
 
 ## Examples
+
+### Files
 Here are some example pff files:
   - [`ZoomifyImageExample3.pff`](https://github.com/lovasoa/pff-extract/files/4083159/ZoomifyImageExample3.pff.gz)
+
+### Code
+  - A parser for the file format itself in C: [pff-extract.c](https://github.com/lovasoa/pff-extract/blob/master/pff-extract.c)
+  - An image downloader that acts as a client to the servlet API in javascript: [zoomify-pff.js](https://github.com/lovasoa/dezoomify/blob/master/dezoomers/zoomify-pff.js)
+  - An image downloader for the servlet API in rust: [pff.rs](https://github.com/lovasoa/dezoomify-rs/tree/master/src/pff) 
