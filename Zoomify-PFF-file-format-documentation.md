@@ -57,7 +57,12 @@ Tile number inside level | 4
 size of the tile contents body in bytes | 4
 index of the JFIF header to use | 4
 
+some files seem to have a different 4-bytes footer that contains only the header index : 
 
+Data | Size (in bytes)
+--- | ---
+index of the JFIF header to use | 4
+ 
 
 ## Tiles numbering
 Tile number 0 is the topleft tile of the maximum zoom level (the level in which the image is the largest).
